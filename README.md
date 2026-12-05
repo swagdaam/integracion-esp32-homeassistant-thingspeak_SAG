@@ -50,6 +50,9 @@ Integrar un dispositivo ESP32 programado con ESPHome a Home Assistant y enviar s
 
 ## Procedimiento
 
+## Nota funcionamiento sensor flama
+El sensor detecta la flama y si esta esta activa por 20 segundos o mas envia el dato, de lo contrario no lo detecta como una amenaza y no envia la alerta
+
 ### 1. ESPHome
 1. Crear `secrets.yaml` en ESPHome con `wifi_ssid`, `wifi_password`, `api_encryption_key` y `ap_password`.
 2. Compilar y subir `ESPHome/esp32_esphome.yaml` (por USB la primera vez, luego por OTA).
